@@ -74,7 +74,7 @@ namespace Jatify.Campfire
             Passwords.Tick();
             PasswordPrompt.Tick();
             LoadBar.Tick();
-            if (NewCharView.Visible) { CharScreen.HideForeign(); NewCharView.Tick(); }
+            if (NewCharView.Visible) { CharScreen.EscSkip = Time.frameCount; CharScreen.HideForeign(); NewCharView.Tick(); }
             Fejd.TitleTick();
             if (!CharScreen.Visible) return;
             if ((Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)) && Input.GetKeyDown(KeyCode.R))
