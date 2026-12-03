@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1
+
+- Achievements: the window no longer asks Steam for a missing icon over and over, which could freeze the list (#1).
+- Character screen: Esc goes one step back. The open window closes; with none open, you are back at the main menu.
+- No more "LiberationSans SDF not found" warning for every text in the log.
+- Favourite servers show their names in place of the crossplay join code.
+
 ## 1.1.0
 
 - New look: the Jatify design. Glass panels, Norse titles and names, Averia descriptions, green actions; the character screen, every window (new world, modifiers, manage saves, add server, password, delete confirms, achievements, stats), new character and the loading bar.

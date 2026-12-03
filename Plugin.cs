@@ -12,7 +12,7 @@ namespace Jatify.Campfire
     // to <save dir>/campfire-backups, and nothing is deleted if that copy fails.
     // The look is the Jatify design's: Jatify UI's own when it is installed (found at runtime, JatifyLook), the
     // design's colours with Valheim's fonts otherwise.
-    [BepInPlugin(Guid, "Campfire", "1.1.0")]
+    [BepInPlugin(Guid, "Campfire", "1.1.1")]
     [BepInDependency("jatify.ui", BepInDependency.DependencyFlags.SoftDependency)]
     public class Plugin : BaseUnityPlugin
     {
